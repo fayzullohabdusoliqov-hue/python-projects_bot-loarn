@@ -8,7 +8,7 @@ try:
 
     @router.message(F.text == "Watch Flags")
     async def flags(message: types.Message):
-        await message.answer_photo(photo=f"{res[0]['png']}")
+        await message.answer_photo(photo=f"{res}")
 except requests.exceptions.ConnectTimeout:
     @router.message(F.text == "Watch Flags")
     async def flags(message: types.Message):
